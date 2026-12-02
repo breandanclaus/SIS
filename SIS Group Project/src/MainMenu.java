@@ -32,7 +32,7 @@ public class MainMenu {
 					}
 				else if (scheduleChoice == 3)
 					{
-						
+						makeOptions(students);
 					}
 				break;
 
