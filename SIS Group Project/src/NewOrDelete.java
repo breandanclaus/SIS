@@ -40,6 +40,8 @@ public class NewOrDelete {
 		
 		students.add(new Student(firstName, lastName, CalculateGPA.getGPA(gradeOne, gradeTwo, gradeThree), classOne, classTwo, classThree, gradeOne, gradeTwo, gradeThree));
 		System.out.println(firstName + " " + lastName + " has been added.");
+		
+		MainMenu.makeOptions(students);
 	}
 
 	public static void deleteStudent(ArrayList<Student> students)
@@ -67,5 +69,7 @@ public class NewOrDelete {
 		{
 			System.out.println("Invalid selection.");
 		}
+		
+		MainMenu.makeOptions(students);
 	}
 }
