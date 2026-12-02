@@ -10,6 +10,7 @@ public class GradesOrSchedule {
 		System.out.println();
 		System.out.println("1) Change Grade");
 		System.out.println("2) Switch Classes");
+		System.out.println("3) Return to Menu");
 		int selection = userIntInput.nextInt();
 		return selection;
 	}
@@ -75,7 +76,7 @@ public class GradesOrSchedule {
 				
 		}
 		
-		changingStudent.setGpa(NewOrDelete.calculateGPA(changingStudent.getGradeOne(), changingStudent.getGradeTwo(), changingStudent.getGradeThree()));
+		changingStudent.setGpa(CalculateGPA.getGPA(changingStudent.getGradeOne(), changingStudent.getGradeTwo(), changingStudent.getGradeThree()));
 	}
 	
 	public static void changeClass(ArrayList<Student> students)

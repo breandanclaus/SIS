@@ -1,7 +1,47 @@
 import java.util.Scanner;
+import java.util.ArrayList;
 
 public class MainMenu {
 	static Scanner userIntInput = new Scanner(System.in);
+	
+	static void makeOptions(ArrayList<Student> students)
+	{
+		switch (MainMenu.showMenu())
+		{
+			case 1:
+				int choice = NewOrDelete.choice();
+				if (choice == 1)
+				{
+					NewOrDelete.addStudent(students);
+				}
+				else if (choice == 2)
+				{
+					NewOrDelete.deleteStudent(students);
+				}
+				break;
+
+			case 2:
+				int scheduleChoice = GradesOrSchedule.choice();
+				if (scheduleChoice == 1)
+					{
+						GradesOrSchedule.changeGrade(students);
+					}
+				else if (scheduleChoice == 2)
+					{
+						GradesOrSchedule.changeClass(students);
+					}
+				else if (scheduleChoice == 3)
+					{
+						
+					}
+				break;
+
+			case 3:
+				Sorting.sortMenu();
+				break;
+		}
+	}
+	
 	static int showMenu()
 	{
 		System.out.println("What would you like to do");
@@ -9,7 +49,6 @@ public class MainMenu {
 		System.out.println("1) add or delete a student");
 		System.out.println("2) change student grades/schedule");
 		System.out.println("3) sort students");
-		System.out.println("4) View Student Information");
 		int selection = userIntInput.nextInt();
 		return selection;
 	}
