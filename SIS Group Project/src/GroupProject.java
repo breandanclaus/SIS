@@ -4,7 +4,7 @@ import java.io.File;
 
 public class GroupProject
 	{
-		static ArrayList<Student> students = new ArrayList<>();
+		public static ArrayList<Student> students = new ArrayList<>();
 		public static void main(String[] args) throws IOException
 			{
 				FillArray.fillArray(students);

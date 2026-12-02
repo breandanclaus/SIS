@@ -11,7 +11,7 @@ public class FillArray
 			
 			while(studentFile.hasNextLine())
 				{
-					students.add(new Student(studentFile.nextLine(), studentFile.nextLine(), 4.00, studentFile.nextLine(), studentFile.nextLine(), studentFile.nextLine(), studentFile.nextLine(), studentFile.nextLine(), studentFile.nextLine()));
+					students.add(new Student(studentFile.nextLine(), studentFile.nextLine(), 4.00 , studentFile.nextLine(), studentFile.nextLine(), studentFile.nextLine(), studentFile.nextLine(), studentFile.nextLine(), studentFile.nextLine()));
 				}
 		}
 	}
