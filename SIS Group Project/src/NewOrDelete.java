@@ -36,7 +36,7 @@ public class NewOrDelete {
 		System.out.println("Third class?");
 		String classThree = userStringInput.nextLine();
 		System.out.println("Grade in that class?");
-		char gradeThree = userCharInput.next().charAt(0);
+		String gradeThree = userStringInput.nextLine().toUpperCase();
 		
 		GroupProject.students.add(new Student(firstName, lastName, calculateGPA(gradeOne, gradeTwo, gradeThree), classOne, classTwo, classThree, gradeOne, gradeTwo, gradeThree));
 	}
@@ -68,7 +68,7 @@ public class NewOrDelete {
 		}
 	}
 
-	private static double calculateGPA(String g1, String g2, String g3)
+	public static double calculateGPA(String g1, String g2, String g3)
 	{
 		double total = gradeToPoints(g1) + gradeToPoints(g2) + gradeToPoints(g3);
 		return Math.round((total / 3.0) * 100.0) / 100.0;

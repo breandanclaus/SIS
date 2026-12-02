@@ -49,6 +49,7 @@ public class GradesOrSchedule {
 				changingStudent.setGradeOne(gradeChange);
 				
 				System.out.println(changingStudent.getFirstName() + "now has a " + changingStudent.getGradeOne() + " in " + changingStudent.getClassOne());
+				break;
 				
 			case 2:
 				System.out.println("You are changing the " + changingStudent.getGradeTwo() + " in " + changingStudent.getClassTwo());
@@ -59,6 +60,7 @@ public class GradesOrSchedule {
 				changingStudent.setGradeTwo(gradeChange);
 				
 				System.out.println(changingStudent.getFirstName() + "now has a " + changingStudent.getGradeTwo() + " in " + changingStudent.getClassTwo());
+				break;
 				
 			case 3:
 				System.out.println("You are changing the " + changingStudent.getGradeThree() + " in " + changingStudent.getClassThree());
@@ -69,10 +71,11 @@ public class GradesOrSchedule {
 				changingStudent.setGradeThree(gradeChange);
 				
 				System.out.println(changingStudent.getFirstName() + "now has a " + changingStudent.getGradeThree() + " in " + changingStudent.getClassThree());
+				break;
 				
 		}
 		
-		changingStudent.setGpa(NewOrDelete.calculateGPA());
+		changingStudent.setGpa(NewOrDelete.calculateGPA(changingStudent.getGradeOne(), changingStudent.getGradeTwo(), changingStudent.getGradeThree()));
 	}
 	
 	public static void changeClass(ArrayList<Student> students)

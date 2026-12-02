@@ -9,6 +9,7 @@ public class MainMenu {
 		System.out.println("1) add or delete a student");
 		System.out.println("2) change student grades/schedule");
 		System.out.println("3) sort students");
+		System.out.println("4) View Student Information");
 		int selection = userIntInput.nextInt();
 		return selection;
 	}
