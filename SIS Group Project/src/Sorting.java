@@ -1,19 +1,28 @@
+import java.util.ArrayList;
 import java.util.Collections;
 import java.util.Scanner;
 
 public class Sorting
 	{
 	static Scanner userIntInput = new Scanner(System.in);
-		public static void sortMenu()
+		public static void sortMenu(ArrayList<Student> students)
 		{
 			int choice = SortStudents.choice();
 			if(choice == 1)
 				{
 					sortName();
+					for (Student s : students) 
+					{
+					    System.out.println(s.getLastName() + ", " + s.getFirstName());
+					}
 				}
 			else if(choice == 2)
 				{
 					sortGPA();
+					for(Student s : students)
+						{
+							System.out.println(s.getGpa() + ", " + s.getFirstName() + ", " + s.getLastName());
+						}
 				}
 			else if(choice == 3)
 				{
