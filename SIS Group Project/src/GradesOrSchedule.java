@@ -77,6 +77,7 @@ public class GradesOrSchedule {
 		}
 		
 		changingStudent.setGpa(CalculateGPA.getGPA(changingStudent.getGradeOne(), changingStudent.getGradeTwo(), changingStudent.getGradeThree()));
+
 	}
 	
 	public static void changeClass(ArrayList<Student> students)
