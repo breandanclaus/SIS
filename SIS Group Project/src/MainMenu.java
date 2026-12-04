@@ -37,7 +37,7 @@ public class MainMenu {
 				break;
 
 			case 3:
-				Sorting.sortMenu();
+				Sorting.sortMenu(students);
 				break;
 		}
 	}
@@ -49,6 +49,7 @@ public class MainMenu {
 		System.out.println("1) add or delete a student");
 		System.out.println("2) change student grades/schedule");
 		System.out.println("3) sort students");
+		System.out.println("Home Change.");
 		int selection = userIntInput.nextInt();
 		return selection;
 	}
