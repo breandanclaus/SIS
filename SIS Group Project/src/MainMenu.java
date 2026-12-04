@@ -37,7 +37,7 @@ public class MainMenu {
 				break;
 
 			case 3:
-				Sorting.sortMenu();
+				Sorting.sortMenu(students);
 				break;
 		}
 	}

@@ -5,6 +5,7 @@ public class CalculateGPA {
 		double total = gradeToPoints(g1) + gradeToPoints(g2) + gradeToPoints(g3);
 		return Math.round((total / 3.0) * 100.0) / 100.0;
 	}
+	
 
 	private static double gradeToPoints(String grade)
 	{
