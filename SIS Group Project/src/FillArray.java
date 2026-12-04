@@ -13,5 +13,11 @@ public class FillArray
 				{
 					students.add(new Student(studentFile.nextLine(), studentFile.nextLine(), 4.00 , studentFile.nextLine(), studentFile.nextLine(), studentFile.nextLine(), studentFile.nextLine(), studentFile.nextLine(), studentFile.nextLine()));
 				}
+			
+			for (int i = 0; i < students.size(); i++)
+				{
+					Student gpaChange = students.get(i);
+					gpaChange.setGpa(CalculateGPA.getGPA(gpaChange.getGradeOne(), gpaChange.getGradeTwo(), gpaChange.getGradeThree()));
+				}
 		}
 	}
