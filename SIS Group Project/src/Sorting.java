@@ -38,9 +38,28 @@ public class Sorting
 				Collections.sort(GroupProject.students, new GPASorter());
 			}
 			public static void sortPeriod()
-			{
-				displayPeriodSorterMenu();
-			}
+				{
+				    int period = displayPeriodSorterMenu();
+				    
+				    if (period < 1 || period > 3)
+				    {
+				        System.out.println("Invalid period selection.");
+				        return;
+				    }
+
+				    Collections.sort(GroupProject.students, new periodSorter(period));
+
+				    System.out.println("\nPeriod " + period + " Roster:");
+				    for (Student s : GroupProject.students)
+				    {
+				        String className = "";
+				        if (period == 1) className = s.getClassOne();
+				        else if (period == 2) className = s.getClassTwo();
+				        else if (period == 3) className = s.getClassThree();
+
+				        System.out.println(className + " - " + s.getLastName() + ", " + s.getFirstName());
+				    }
+				}
 			
 			
 			public static int displayPeriodSorterMenu()
