@@ -32,10 +32,7 @@ public class Sorting
 				{
 					sortPeriod();
 				}
-			else if(choice == 4)
-				{
-					MainMenu.makeOptions(students);
-				}
+			backToMenu();
 		}
 			public static void sortName()
 			{
@@ -81,4 +78,24 @@ public class Sorting
 					int selection = userIntInput.nextInt();
 					return selection;
 				}
+			public static void backToMenu()
+			{
+				System.out.println("Would you like to return to the main menu.");
+				System.out.println("(1) Yes");
+				System.out.println("(2) No");
+				int selection = userIntInput.nextInt();
+				if(selection == 1)
+					{
+						MainMenu.makeOptions(GroupProject.students);
+					}
+				else if(selection == 2)
+					{
+						System.exit(0);
+					}
+				else
+					{
+						System.out.println("Invalid selection try again");
+						backToMenu();
+					}
+			}
 	}
