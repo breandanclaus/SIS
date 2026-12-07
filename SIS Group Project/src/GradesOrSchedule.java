@@ -111,18 +111,23 @@ public class GradesOrSchedule {
 				
 				int switchChoice = userIntInput.nextInt();
 				
-				String temp = changingStudent.getClassOne();
+				String tempClass = changingStudent.getClassOne();
+				String tempGrade = changingStudent.getGradeOne();
 				if (switchChoice == 1)
 					{
 						changingStudent.setClassOne(changingStudent.getClassTwo());
-						changingStudent.setClassTwo(temp);
-						System.out.println(temp + "is now "  + changingStudent.getClassOne());
+						changingStudent.setClassTwo(tempClass);
+						changingStudent.setGradeOne(changingStudent.getGradeTwo());
+						changingStudent.setGradeTwo(tempGrade);
+						System.out.println(tempClass + "is now "  + changingStudent.getClassOne());
 					}
 				else if (switchChoice == 2)
 					{
 						changingStudent.setClassOne(changingStudent.getClassThree());
-						changingStudent.setClassThree(temp);
-						System.out.println(temp + "is now " + changingStudent.getClassOne());
+						changingStudent.setClassThree(tempClass);
+						changingStudent.setGradeOne(changingStudent.getGradeThree());
+						changingStudent.setGradeThree(tempGrade);
+						System.out.println(tempClass + "is now " + changingStudent.getClassOne());
 					}
 				break;
 				
@@ -134,18 +139,23 @@ public class GradesOrSchedule {
 				
 				switchChoice = userIntInput.nextInt();
 				
-				temp = changingStudent.getClassTwo();
+				tempClass = changingStudent.getClassTwo();
+				tempGrade = changingStudent.getGradeTwo();
 				if (switchChoice == 1)
 					{
 						changingStudent.setClassTwo(changingStudent.getClassOne());
-						changingStudent.setClassOne(temp);
-						System.out.println(temp + "is now " + changingStudent.getClassTwo());
+						changingStudent.setClassOne(tempClass);
+						changingStudent.setGradeTwo(changingStudent.getGradeOne());
+						changingStudent.setGradeOne(tempGrade);
+						System.out.println(tempClass + "is now " + changingStudent.getClassTwo());
 					}
 				else if (switchChoice == 2)
 					{
 						changingStudent.setClassTwo(changingStudent.getClassThree());
-						changingStudent.setClassThree(temp);
-						System.out.println(temp + "is now " + changingStudent.getClassTwo());
+						changingStudent.setClassThree(tempClass);
+						changingStudent.setGradeTwo(changingStudent.getGradeThree());
+						changingStudent.setGradeThree(tempGrade);
+						System.out.println(tempClass + "is now " + changingStudent.getClassTwo());
 					}
 				break;
 				
@@ -157,18 +167,23 @@ public class GradesOrSchedule {
 				
 				switchChoice = userIntInput.nextInt();
 				
-				temp = changingStudent.getClassThree();
+				tempClass = changingStudent.getClassThree();
+				tempGrade = changingStudent.getGradeThree();
 				if (switchChoice == 1)
 					{
 						changingStudent.setClassThree(changingStudent.getClassOne());
-						changingStudent.setClassOne(temp);
-						System.out.println(temp + "is now " + changingStudent.getClassThree());
+						changingStudent.setClassOne(tempClass);
+						changingStudent.setGradeThree(changingStudent.getGradeOne());
+						changingStudent.setGradeOne(tempGrade);
+						System.out.println(tempClass + "is now " + changingStudent.getClassThree());
 					}
 				else if (switchChoice == 2)
 					{
 						changingStudent.setClassThree(changingStudent.getClassTwo());
-						changingStudent.setClassTwo(temp);
-						System.out.println(temp + "is now " + changingStudent.getClassThree());
+						changingStudent.setClassTwo(tempClass);
+						changingStudent.setGradeThree(changingStudent.getGradeTwo());
+						changingStudent.setGradeTwo(tempGrade);
+						System.out.println(tempClass + "is now " + changingStudent.getClassThree());
 					}
 				break;
 		}
