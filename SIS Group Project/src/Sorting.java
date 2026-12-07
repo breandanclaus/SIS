@@ -15,6 +15,8 @@ public class Sorting
 					{
 					    System.out.println(s.getLastName() + ", " + s.getFirstName());
 					}
+					System.out.println("");
+					MainMenu.makeOptions(students);
 				}
 			else if(choice == 2)
 				{
@@ -23,6 +25,8 @@ public class Sorting
 						{
 							System.out.println(s.getGpa() + ", " + s.getFirstName() + ", " + s.getLastName());
 						}
+					System.out.println("");
+					MainMenu.makeOptions(students);
 				}
 			else if(choice == 3)
 				{
@@ -60,6 +64,8 @@ public class Sorting
 
 				        System.out.println(className + " - " + s.getLastName() + ", " + s.getFirstName());
 				    }
+				    System.out.println("");
+				    MainMenu.makeOptions(GroupProject.students);
 				}
 			
 			

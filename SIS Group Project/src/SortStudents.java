@@ -9,6 +9,7 @@ public class SortStudents {
 		System.out.println("1) Sort by last name");
 		System.out.println("2) Sort by GPA");
 		System.out.println("3) Sort by period");
+		System.out.println("4) Return to menu");
 		int selection = userIntInput.nextInt();
 		return selection;
 	}
