@@ -9,8 +9,9 @@ public class NewOrDelete {
 	{
 		System.out.println("Add or Delete a Student");
 		System.out.println();
-		System.out.println("1) Add a student");
-		System.out.println("2) Delete a student");
+		System.out.println("1) Add A Student");
+		System.out.println("2) Delete A Student");
+		System.out.println("3) Return To Menu");
 		int selection = userIntInput.nextInt();
 		return selection;
 	}
@@ -38,7 +39,7 @@ public class NewOrDelete {
 		System.out.println("Grade in that class?");
 		String gradeThree = userStringInput.nextLine().toUpperCase();
 		
-		students.add(new Student(firstName, lastName, CalculateGPA.getGPA(gradeOne, gradeTwo, gradeThree), classOne, classTwo, classThree, gradeOne, gradeTwo, gradeThree));
+		students.add(new Student(firstName, lastName, CalculateGPA.getGPA(gradeOne, gradeTwo, gradeThree), classOne, gradeOne, classTwo, gradeTwo, classThree, gradeThree));
 		System.out.println(firstName + " " + lastName + " has been added.");
 		
 		MainMenu.makeOptions(students);

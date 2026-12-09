@@ -18,6 +18,10 @@ public class MainMenu {
 				{
 					NewOrDelete.deleteStudent(students);
 				}
+				else if (choice == 3)
+					{
+						makeOptions(students);
+					}
 				break;
 
 			case 2:

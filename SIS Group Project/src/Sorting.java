@@ -90,7 +90,7 @@ public class Sorting
 					}
 				else if(selection == 2)
 					{
-						System.exit(0);
+						sortMenu(GroupProject.students);
 					}
 				else
 					{
