@@ -4,6 +4,10 @@ import java.util.Scanner;
 
 public class Sorting
 	{
+		public static final String GREEN = "\u001B[32m";
+		public static final String YELLOW = "\u001B[33m";
+		public static final String RED = "\u001B[31m";
+		public static final String RESET = "\u001B[0m";
 	static Scanner userIntInput = new Scanner(System.in);
 		public static void sortMenu(ArrayList<Student> students)
 		{
@@ -23,7 +27,18 @@ public class Sorting
 					sortGPA();
 					for(Student s : students)
 						{
-							System.out.println(s.getGpa() + ", " + s.getFirstName() + ", " + s.getLastName());
+							if (s.getGpa() >= 3)
+								{
+									System.out.println(GREEN + s.getGpa() + ", " + s.getFirstName() + ", " + s.getLastName() + RESET);
+								}
+							else if (s.getGpa() < 3 && s.getGpa() >= 2)
+								{
+									System.out.println(YELLOW + s.getGpa() + ", " + s.getFirstName() + ", " + s.getLastName() + RESET);
+								}
+							else if (s.getGpa() <= 2)
+								{
+									System.out.println(RED + s.getGpa() + ", " + s.getFirstName() + ", " + s.getLastName() + RESET);
+								}
 						}
 					System.out.println("");
 					MainMenu.makeOptions(students);
