@@ -27,11 +27,6 @@ public class NewOrDelete {
 		String lastName = userStringInput.nextLine();
 		
 		System.out.println("First class?");
-		for (int i = 0; i < 3; i++)
-			{
-				System.out.println((i+1) + ") " + classes[i]);
-			}
-		classChoice = userIntInput.nextInt();
 		String classOne = userStringInput.nextLine();
 		System.out.println("Grade in that class?");
 		String gradeOne = userStringInput.nextLine().toUpperCase();
